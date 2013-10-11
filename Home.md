@@ -1,1 +1,1 @@
-Welcome to the lkde.github.io wiki!1
+Welcome to the lkde.github.io wiki!
