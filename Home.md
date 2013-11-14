@@ -22,4 +22,5 @@ Beginning programmers can achieve great experience in this project! I will teach
 
 Experienced hackers who lack KDE3 features and know that Trinity project is wrong are welcome here!
 
-# **[Become a member!](https://github.com/lkde/lkde.github.io/issues/new?assignee=midenok&title=New+member&body=Please,+enroll+me+as+developer!)** #
+### [1. Register on Github](https://github.com/join)
+### [2. Become member!](https://github.com/lkde/lkde.github.io/issues/new?assignee=midenok&title=New+member&body=Please,+enroll+me+as+developer!)
