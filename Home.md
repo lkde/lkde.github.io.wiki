@@ -2,7 +2,7 @@ KDE4 is bloatware with useless features and kid visuals. Please, help to return 
 
 LKDE stands for 'Lightweight KDE'. My vision is to get it to stable popular condition and merge it back to KDE4 (because they will want it).
 
-Current status is: _debugging KDE 4.11 core components_
+Current status is: _[merging Kicker from KDE 3](https://github.com/lkde/git/issues/4)_
 
 Current task list:
   1. establish collaborative environment
