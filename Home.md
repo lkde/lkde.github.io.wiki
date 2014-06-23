@@ -2,17 +2,14 @@ KDE4 is bloatware with useless features and kid visuals. Please, help to return 
 
 LKDE stands for 'Lightweight KDE'. My vision is to get it to stable popular condition and merge it back to KDE4 (because they will want it).
 
-Current status is: _[merging Kicker from KDE 3](https://github.com/lkde/git/issues/4)_
+Current status is: _[fixing KDevelop bugs](https://bugs.kde.org/buglist.cgi?order=Importance&emailreporter1=1&emailtype1=substring&query_format=advanced&bug_status=UNCONFIRMED&bug_status=CONFIRMED&bug_status=ASSIGNED&bug_status=REOPENED&email1=midenok&product=kdevelop)_
 
-Current task list:
+Current objectives:
   1. establish collaborative environment
-  2. replace SQL config engine with old-style file-based .ini engine
-  3. turn off needless daemons (like Nepomuk)
-  4. add some missing features to taskbar
-  5. merge KDE3 window manager features
-  6. make 'Standard look and feel'
-  7. make these changes as switchable 'Classic mode'
-  1. achieve large userbase
+  2. fix bugs! KDE has a lots of bugs!
+  3. merge missing features from KDE3
+  4. general UI polishing
+  5. merge [KLyDE](https://trello.com/b/dh60vngP/klyde)
   2. merge back to KDE4
 
 
