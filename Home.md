@@ -1,6 +1,6 @@
 LKDE is exploration, research, education and general improvements project. The main goal is to make stable, consistent UI good looking desktop system on basis of KDE. This involves hard participation and coding in upstream projects. In fact, there is no need to fork until some special requirements will occur. So, basically these pages are more about exploration and participation of small group of people focused on particular tasks.
 
-LKDE stands for 'Lightweight KDE'. The initial attention was to drop overbloating services to improve performance, but since KDE has already achieved good performance results this goal is now deactualized. The lightness, though, is still one of our priorities as well as keeping eye on KLyDE.
+LKDE stands for 'Lightweight KDE'. The initial attention was to drop overbloating services to improve performance, but since KDE has already achieved good performance results this goal is now deactualized. The lightness, though, is still one of our priorities as well as keeping eye on KLyDE which has some achievements in this direction.
 
 Current status is: _[fixing KDevelop bugs](https://bugs.kde.org/buglist.cgi?order=Importance&emailreporter1=1&emailtype1=substring&query_format=advanced&bug_status=UNCONFIRMED&bug_status=CONFIRMED&bug_status=ASSIGNED&bug_status=REOPENED&email1=midenok&product=kdevelop)_
 
