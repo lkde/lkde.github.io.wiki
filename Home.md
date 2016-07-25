@@ -15,6 +15,3 @@ Experienced hackers who lack KDE3 features and know that Trinity project is wron
 ### 1. [Compile KDevelop](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository)
 ### 2. [Choose bug](https://bugs.kde.org/buglist.cgi?order=Importance&emailreporter1=1&emailtype1=substring&query_format=advanced&bug_status=UNCONFIRMED&bug_status=CONFIRMED&bug_status=ASSIGNED&bug_status=REOPENED&email1=midenok&product=kdevelop)
 ### 3. [Become member!](https://github.com/lkde/lkde.github.io/issues/new?assignee=midenok&labels[]=new+member&title=%28please,+type+your+name%29&body=Please,+enroll+me+as+developer!%0A%0AMy+experience:%0A%0AMy+city:%0A%0ABackrgound+info:)
-
-#### Links
-* 
